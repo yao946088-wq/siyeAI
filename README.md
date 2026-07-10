@@ -6,6 +6,16 @@
 
 > 当前仓库为 H5 前端展示版，不包含完整商业后端、管理后台、数据库、模型服务和正式部署脚本。
 
+## 在线演示
+
+演示地址：[https://siyeai.pengqiyao.cn/](https://siyeai.pengqiyao.cn/)
+
+## 加入交流群
+
+扫描下方二维码加入官方群，获取项目交流、部署和二次开发相关信息。
+
+<img src="static/official-qq-group.jpg" alt="四叶 AI 官方群二维码" width="320">
+
 ## Preview
 
 ### H5 用户端
