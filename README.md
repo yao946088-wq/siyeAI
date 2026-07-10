@@ -14,6 +14,8 @@
 
 扫描下方二维码加入官方群，获取项目交流、部署和二次开发相关信息。
 
+QQ群：1083699002
+
 <img src="static/official-qq-group.jpg" alt="四叶 AI 官方群二维码" width="320">
 
 ## Preview

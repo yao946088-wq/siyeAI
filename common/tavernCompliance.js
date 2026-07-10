@@ -1,5 +1,5 @@
 ﻿var AGE_CONFIRM_KEY = 'tavern_age_confirmed_v1';
-var OFFICIAL_QQ_GROUP = '3956835038';
+var OFFICIAL_QQ_GROUP = '1083699002';
 var OFFICIAL_QQ_QR = '/static/official-qq-group.jpg';
 
 function storageGet(key) {
